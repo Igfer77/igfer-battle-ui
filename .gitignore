@@ -1,0 +1,16 @@
+*.jar
+*.apk
+*.zip
+*.gba
+*.gbc
+*.gb
+*.nds
+*.3ds
+*.rom
+*.sav
+*.log
+.env*
+config/
+backups/
+.DS_Store
+Thumbs.db
