@@ -1,8 +1,14 @@
 **English** · [Español](pruebas.md)
 
-# RC9.8.1 validation
+# RC9.8.2 validation
 
 [Back to the guide](../README.md) · [Windows test matrix](../tests/pc-en.csv)
+
+## X items in RC9.8.2
+
+Extracted client methods passed 3,440 checks covering six stats, starting stages from −6 to +6, different targets, repeated results and server corrections. The 240 simulated battle sequences were also rerun. Live PC testing is pending.
+
+The interface tracks items used by the local player. A targeted response without a stage update triggers an estimate of two stages. Server rules may differ. An empty target list gives no boost. Report any mismatch with the item, target, prior stage and log message. Check partner uses separately in co-op.
 
 ## Previous lab results
 

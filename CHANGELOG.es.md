@@ -2,6 +2,12 @@
 
 # Historial de versiones
 
+## RC9.8.2 · Windows · MonMMO 0.2.223
+
+- Al recibir el resultado del objeto, Igfer busca al Pokémon seleccionado por su identificador y actualiza su indicador en individuales y dobles.
+- Admite X Attack, X Defense, X Speed, X Sp. Atk, X Sp. Def y X Accuracy. La estimación de +2 niveles tiene un límite de +6 y se reemplaza cuando llega el estado del servidor.
+- Pendiente de confirmación en línea. [Pruebas y límites](docs/pruebas.md).
+
 ## RC9.8.1 · Windows · MonMMO 0.2.223
 
 - Una estrella dorada identifica a los shiny entre el nombre y el género en individuales y dobles.

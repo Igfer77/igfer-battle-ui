@@ -2,7 +2,7 @@
 
 <div align="center">
   <img src="docs/media/brand.svg" width="820" alt="Igfer Battle UI for MonMMO">
-  <p><strong>Windows PC · MonMMO 0.2.223 · RC9.8.1</strong></p>
+  <p><strong>Windows PC · MonMMO 0.2.223 · RC9.8.2</strong></p>
   <p><a href="#installation">Installation</a> · <a href="#in-battle">Features</a> · <a href="docs/support.md">Troubleshooting</a> · <a href="docs/testing.md">Testing</a> · <a href="CHANGELOG.md">Changelog</a></p>
 </div>
 
@@ -15,7 +15,7 @@ Igfer Battle UI brings actions, HP and a turn-by-turn log together in MonMMO. Pl
 
 ## Installation
 
-1. Open [Igfer-RC9.8.1.html](download/Igfer-RC9.8.1.html) on GitHub and click **Download raw file**. If you used **Code → Download ZIP**, extract the archive and find the HTML file under `download`.
+1. Open [Igfer-RC9.8.2.html](download/Igfer-RC9.8.2.html) on GitHub and click **Download raw file**. If you used **Code → Download ZIP**, extract the archive and find the HTML file under `download`.
 2. Close the game and launcher. Press **Win + R** and open the default installation folder.
 
    ```text
@@ -27,7 +27,7 @@ Igfer Battle UI brings actions, HP and a turn-by-turn log together in MonMMO. Pl
 5. Click **Download verified JAR**. Copy the result to `app` and confirm replacement. Keep the exact name `client-0.2.223.jar`, removing any suffix such as `(1)`.
 6. Start MonMMO, select **Settings → Display → Battle → Igfer Battle UI** and enter a new battle. Hold **H** to check the history.
 
-The patcher accepts the verified original client and supported Igfer RC9.6, RC9.7 and RC9.8 builds. Each player supplies their own [MonMMO installation](https://monmmo.com/download).
+The patcher accepts the verified original client and supported Igfer RC9.6, RC9.7, RC9.8 and RC9.8.1 builds. Each player supplies their own [MonMMO installation](https://monmmo.com/download).
 
 ## In battle
 
@@ -38,13 +38,14 @@ The patcher accepts the verified original client and supported Igfer RC9.6, RC9.
 | Fight | Type, category, power, accuracy, priority, PP, effectiveness and move description. |
 | Targets | Choose an opponent or ally when the move permits it. The client handles each player's turn. |
 | Mega Evolution | The icon in move details activates when the game allows it and the Pokémon holds a compatible stone. |
+| X items | After a reported effect on your target, the HUD estimates +2 stages if a stage update is missing. [Test notes](docs/testing.md) |
 | Stat changes | Green boosts and red drops. Compact stage labels keep crowded doubles cards readable. |
 | Field and abilities | Field effects, ability announcements with sprites and hover details. |
 | Battle log | Turn history with damage and healing in HP and percentages based on client data. |
 
 ![Fight menu with Leech Seed selected, move details and PP](docs/media/fight.png)
 
-*Screenshots show an earlier development build. RC9.8.1 includes subsequent updates to the log, Mega Evolution button and shiny markers.*
+*Screenshots show an earlier development build. RC9.8.2 includes subsequent updates to the log, Mega Evolution button and shiny markers.*
 
 ### Reading the log
 

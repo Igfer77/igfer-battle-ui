@@ -21,3 +21,8 @@ Dobles,Alternar tamaños de ventana con clima y estadísticas,La fila de PS qued
 Ambos,Alternar shiny y normal con nombres largos,Estrella solo en shiny sin tapar género ni nivel,Pendiente,,
 Ambos,Entrar con un shiny sin género,La estrella queda junto al nombre y no aparece género,Pendiente,,
 PC,Restaurar el JAR oficial tras cerrar el juego,Arranca el cliente original de la misma versión,Pendiente,,
+Singles,Usar X Attack desde neutro,Solo tras la respuesta aparece Atk. Contrastar 2× con el juego,Pendiente,,
+Dobles,Usar X Speed en el segundo aliado,Solo cambia Spe de ese aliado,Pendiente,,
+Ambos,Repetir hasta +6 y cambiar Pokémon,Sin aumento por encima de +6 ni transferencia al sustituto,Pendiente,,
+Ambos,Cancelar el uso o recibir aviso sin efecto,Sin nuevos indicadores,Pendiente,,
+Co-op,Comparar objeto propio y del compañero,Registrar el resultado por jugador y por objetivo,Pendiente,,

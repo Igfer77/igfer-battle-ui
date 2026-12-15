@@ -2,6 +2,12 @@
 
 # Changelog
 
+## RC9.8.2 · Windows · MonMMO 0.2.223
+
+- Igfer now matches the item response to the selected Pokémon by ID and updates its stat indicator in singles and doubles.
+- Supports X Attack, X Defense, X Speed, X Sp. Atk, X Sp. Def and X Accuracy. The +2 stage estimate caps at +6. Server snapshots override it.
+- Live verification pending. [Tests and limitations](docs/testing.md).
+
 ## RC9.8.1 · Windows · MonMMO 0.2.223
 
 - Added a gold shiny star between the name and gender in singles and doubles.

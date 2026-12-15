@@ -1,8 +1,14 @@
 [English](testing.md) · **Español**
 
-# Validación de RC9.8.1
+# Validación de RC9.8.2
 
 [Volver a la guía](../README.es.md) · [Matriz de pruebas en Windows](../tests/pc.csv)
+
+## Objetos X en RC9.8.2
+
+Se probaron los métodos extraídos del cliente con 3.440 comprobaciones sobre seis estadísticas, niveles iniciales de −6 a +6, distintos objetivos, respuestas repetidas y correcciones del servidor. También se repitieron las 240 secuencias simuladas de combate. Falta probar la respuesta real de MonMMO en PC.
+
+La interfaz sigue los objetos que usa el jugador local. Si llega una respuesta con el objetivo pero sin una actualización de niveles, se estiman dos niveles. El servidor puede aplicar otras reglas. Una respuesta sin objetivos no genera un aumento. Si el indicador falta o el valor difiere, anota el objeto, el objetivo, el nivel anterior y el mensaje del registro. Comprueba además los objetos que usa el compañero en co-op.
 
 ## Resultados de laboratorio
 

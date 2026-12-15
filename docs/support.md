@@ -16,11 +16,11 @@
 Open PowerShell in the folder containing the file. Run the relevant command and compare the complete result with [SHA-256 checksums](../SHA256SUMS.txt).
 
 ```powershell
-Get-FileHash .\Igfer-RC9.8.1.html -Algorithm SHA256
+Get-FileHash .\Igfer-RC9.8.2.html -Algorithm SHA256
 Get-FileHash .\client-0.2.223.jar -Algorithm SHA256
 ```
 
-The patcher verifies each output before offering the download. Two valid hashes reflect differences in JAR compression. Both builds contain the same RC9.8.1 files.
+The patcher verifies each output before offering the download. Two valid hashes reflect differences in JAR compression. Both builds contain the same RC9.8.2 files.
 
 ## The browser shows code or rejects the file
 

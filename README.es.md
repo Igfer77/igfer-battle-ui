@@ -2,7 +2,7 @@
 
 <div align="center">
   <img src="docs/media/brand.svg" width="820" alt="Igfer Battle UI para MonMMO">
-  <p><strong>Windows PC · MonMMO 0.2.223 · RC9.8.1</strong></p>
+  <p><strong>Windows PC · MonMMO 0.2.223 · RC9.8.2</strong></p>
   <p><a href="#instalación">Instalación</a> · <a href="#en-combate">Funciones</a> · <a href="docs/soporte.md">Solución de problemas</a> · <a href="docs/pruebas.md">Pruebas</a> · <a href="CHANGELOG.es.md">Cambios</a></p>
 </div>
 
@@ -15,7 +15,7 @@ Igfer Battle UI reúne las acciones, los PS y el historial de cada turno en la p
 
 ## Instalación
 
-1. Abre [Igfer-RC9.8.1.html](download/Igfer-RC9.8.1.html) y pulsa **Download raw file** en GitHub. Si descargaste el ZIP del repositorio, extráelo y abre el archivo de la carpeta `download`.
+1. Abre [Igfer-RC9.8.2.html](download/Igfer-RC9.8.2.html) y pulsa **Download raw file** en GitHub. Si descargaste el ZIP del repositorio, extráelo y abre el archivo de la carpeta `download`.
 2. Cierra el juego y el launcher. Pulsa **Win + R** y abre la carpeta de instalación habitual.
 
    ```text
@@ -27,7 +27,7 @@ Igfer Battle UI reúne las acciones, los PS y el historial de cada turno en la p
 5. Pulsa **Descargar JAR verificado**. Copia el resultado en `app` y confirma el reemplazo. El nombre debe ser exactamente `client-0.2.223.jar`, sin sufijos como `(1)`.
 6. Abre MonMMO, selecciona **Settings → Display → Battle → Igfer Battle UI** y entra en un combate nuevo. Mantén **H** para comprobar que aparece el historial.
 
-El parche acepta el cliente original verificado y las versiones compatibles de Igfer RC9.6, RC9.7 y RC9.8. El repositorio distribuye el parche. Cada jugador aporta su propia instalación de [MonMMO](https://monmmo.com/download).
+El parche acepta el cliente original verificado y las versiones compatibles de Igfer RC9.6, RC9.7, RC9.8 y RC9.8.1. El repositorio distribuye el parche. Cada jugador aporta su propia instalación de [MonMMO](https://monmmo.com/download).
 
 ## En combate
 
@@ -38,13 +38,14 @@ El parche acepta el cliente original verificado y las versiones compatibles de I
 | Fight | Tipo, categoría, potencia, precisión, prioridad, PP, efectividad y descripción del movimiento. |
 | Objetivos | Elige un rival o un aliado cuando el movimiento lo permita. El cliente gestiona los turnos de cada jugador. |
 | Mega Evolución | Icono en la descripción del movimiento. Se activa si el juego permite la evolución y el Pokémon lleva la piedra compatible. |
+| Objetos X | Si se informa un efecto en tu objetivo sin una actualización de niveles, el panel estima +2 niveles. [Notas de prueba](docs/pruebas.md) |
 | Estadísticas | Aumentos en verde y reducciones en rojo. En dobles con muchos cambios se muestran las etapas compactas. |
 | Campo y habilidades | Indicadores de efectos, avisos con sprite y detalles al pasar el cursor. |
 | Battle Log | Acciones por turno, daño y recuperación en números y porcentajes según la información que comunica el cliente. |
 
 ![Vista de Fight con Leech Seed seleccionado, información del movimiento y PP](docs/media/fight.png)
 
-*Las capturas corresponden a una versión de desarrollo anterior. La RC9.8.1 incluye mejoras posteriores en el historial, el botón de Mega Evolución y los indicadores shiny.*
+*Las capturas corresponden a una versión de desarrollo anterior. La RC9.8.2 incluye mejoras posteriores en el historial, el botón de Mega Evolución y los indicadores shiny.*
 
 ### Cómo leer el historial
 

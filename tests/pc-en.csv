@@ -21,3 +21,8 @@ Doubles,Resize with weather and stat changes,HP row clears menu and field effect
 Both,Compare shiny and regular Pokémon with long names,Only shiny has a star and gender and level stay visible,Pending,,
 Both,Use a genderless shiny,Star by name without gender symbol,Pending,,
 PC,Close game and restore official JAR,Original client starts at same version,Pending,,
+Singles,Use X Attack from neutral,Atk appears after response. Compare 2× against actual game,Pending,,
+Doubles,Use X Speed on the second ally,Only that ally gets a Spe change,Pending,,
+Both,Repeat to +6 and switch,No gain beyond +6 or transfer to replacement,Pending,,
+Both,Cancel or get a no-effect response,No new indicators,Pending,,
+Co-op,Compare player and partner item uses,Record outcome by player and target,Pending,,
