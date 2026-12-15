@@ -2,6 +2,15 @@
 
 # Changelog
 
+## RC9.9.1 · Windows · MonMMO 0.2.223
+
+Release candidate. [Installation](README.md#installation) · [Testing and limitations](docs/testing.md)
+
+- Adds HD field icons, hover details and spread warnings for doubles.
+- Restores RC9.8.8 HP and EXP animations.
+- Reuses stat labels, builds tooltips on demand and clears stale data between battles.
+- The local patcher accepts 20 verified inputs including RC9.8.8 and RC9.9 test builds.
+
 ## RC9.8.8-test · Windows · MonMMO 0.2.223
 
 - Move cards now show large type icons on the left, a selection marker and a dedicated PP counter.

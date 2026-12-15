@@ -2,6 +2,15 @@
 
 # Historial de versiones
 
+## RC9.9.1 · Windows · MonMMO 0.2.223
+
+Versión candidata. [Instalación](README.es.md#instalación) · [Pruebas y límites](docs/pruebas.md)
+
+- Añade iconos HD del campo, detalles al pasar el cursor y alertas de alcance en dobles.
+- Recupera las animaciones de PS y EXP de la RC9.8.8.
+- Reutiliza textos de estadísticas y prepara detalles al consultarlos. Limpia los datos al cambiar de combate.
+- El parche local admite 20 archivos de entrada verificados, incluidas la RC9.8.8 y la RC9.9 de prueba.
+
 ## RC9.8.8-test · Windows · MonMMO 0.2.223
 
 - Las tarjetas de movimientos muestran iconos de tipo grandes a la izquierda, un indicador de selección y un recuadro para los PP.

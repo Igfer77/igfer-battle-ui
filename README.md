@@ -2,34 +2,39 @@
 
 <div align="center">
   <img src="docs/media/brand.svg" width="820" alt="Igfer Battle UI for MonMMO">
-  <p><strong>Windows PC · MonMMO 0.2.223 · RC9.8.8-test</strong></p>
+  <p><strong>Windows PC · MonMMO 0.2.223 · RC9.9.1</strong></p>
   <p><a href="#installation">Installation</a> · <a href="#in-battle">Features</a> · <a href="docs/support.md">Troubleshooting</a> · <a href="docs/testing.md">Testing</a> · <a href="CHANGELOG.md">Changelog</a></p>
 </div>
 
-Igfer Battle UI brings actions, HP and a turn-by-turn log together in MonMMO. Play singles, doubles or co-op and switch back to the original interface under **Settings → Display → Battle**.
+# See the field before you pick a move
 
-**RC9.8.8-test** · Fight keeps its 2 × 2 layout. Each card shows the type on the left, an effectiveness multiplier and a PP counter. Yellow marks your selection.
+Will Surf hit your teammate? How much HP did your opponent recover last turn? **Igfer Battle UI** puts target previews, stat changes and a turn-by-turn log next to your moves. In doubles and co-op, track all four Pokémon and see who acts next.
 
-![Singles battle showing Iron Thorns and Ponyta, with actions on the left and the log on the right](docs/media/singles.png)
+**[Download for Windows · ZIP](https://github.com/Igfer77/igfer-battle-ui/archive/refs/heads/main.zip)** · [Get help](docs/support.md) · [Report a problem](https://github.com/Igfer77/igfer-battle-ui/issues/new/choose)
 
-> **Before installing**  
-> This release candidate is for PC testing. Check that your client is **0.2.223**. If the launcher has updated to another version, keep that client and wait for a compatible patch.
+> Release candidate for [MonMMO](https://monmmo.com/download) **0.2.223**. If your launcher has moved to a newer version, keep the official update.
+
+![Singles battle with the turn log beside the action menu](docs/media/singles.png)
 
 ## Installation
 
-1. Open [Igfer-RC9.8.8-test.html](download/Igfer-RC9.8.8-test.html) on GitHub and click **Download raw file**. If you used **Code → Download ZIP**, extract the archive and find the HTML file under `download`.
-2. Close the game and launcher. Press **Win + R** and open the default installation folder.
+1. **Extract the ZIP** and open the `download` folder. Close MonMMO and its launcher.
+2. Press **Win + R**, paste `%LOCALAPPDATA%\MonMMO\game\MonMMO\app` and press Enter. **Copy** `client-0.2.223.jar` to a separate backup folder. Keep the `app` window open.
+3. Open **Igfer-RC9.9.1.html** in Chrome or Edge. Click **Choose my JAR**, select the file in `app`, then click **Download verified JAR**. Processing stays on your PC.
+4. Copy the downloaded JAR into `app` and confirm replacement. The exact name must be `client-0.2.223.jar`. Remove any suffix such as `(1)` before copying.
+5. Launch the game and select **Settings → Display → Battle → Igfer Battle UI**. Enter a new battle and hold **H** to see the history.
 
-   ```text
-   %LOCALAPPDATA%\MonMMO\game\MonMMO\app
-   ```
+Already using Igfer? Follow the same steps and keep your original backup. If the patcher rejects your file, [check your version](docs/support.md).
 
-3. Back up `client-0.2.223.jar` outside the game folder. Keep the original for recovery.
-4. Open the saved HTML file in an up-to-date Chrome or Edge browser. Choose **English** if needed. Click **Choose my JAR** and select the installed file. The patcher processes it locally and checks both input and output using SHA-256.
-5. Click **Download verified JAR**. Copy the result to `app` and confirm replacement. Keep the exact name `client-0.2.223.jar`, removing any suffix such as `(1)`.
-6. Start MonMMO, select **Settings → Display → Battle → Igfer Battle UI** and enter a new battle. Hold **H** to check the history.
+## What's new in RC9.9.1
 
-The patcher recognizes 17 verified builds, including the original client, RC9.8.2 and test builds through RC9.8.7. Each player needs their own [MonMMO installation](https://monmmo.com/download).
+- **Before you attack**, yellow marks your target and cyan shows alternatives. For supported spread moves, red warns that an ally is in the projected area.
+- **During the turn**, spot weather, terrain and screens by their icons. Hover over a card for details.
+- **After the turn**, hold **H** to review damage and healing. HP and EXP bars use the familiar RC9.8.8 animations again.
+
+![Icon guide for weather, terrain, hazards, screens and other field effects](docs/media/field-hd.png)
+
+Spread previews recognize 31 moves by English name. Effectiveness uses visible types. Abilities and other effects can change the outcome. Observed move tracking relies on English battle messages.
 
 ## In battle
 

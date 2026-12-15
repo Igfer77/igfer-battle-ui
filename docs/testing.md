@@ -1,12 +1,18 @@
 **English** · [Español](pruebas.md)
 
-# RC9.8.8-test validation
+# RC9.9.1 validation
 
 [Back to the guide](../README.md) · [Windows test matrix](../tests/pc-en.csv)
 
+## RC9.9.1 · Lab checks
+
+We matched 450,000 HP values against RC9.8.8 and checked EXP bar widths in 104,000 cases including level transitions. We simulated 1,000 sessions of 500 frames with resizing and cleanup between battles. Patcher tests ran in Node with a simulated page.
+
+Before marking this build stable, test a level-up, Surf alongside an ally, the second target in doubles, H history and backup recovery on Windows. Include a co-op partner using Classic.
+
 ## Move cards
 
-Tests covered 268,800 combinations of dimensions, labels, PP and effectiveness using extracted methods and simulated dependencies. Checks also covered 602 panel placements and 249 category draws. Regression tests simulated 19,200 turns. Both patcher languages were tested with 17 supported inputs.
+Tests covered 268,800 combinations of dimensions, labels, PP and effectiveness using extracted methods and simulated dependencies. Checks also covered 602 panel placements and 249 category draws. Regression tests simulated 19,200 turns. Both patcher languages were tested with 20 supported inputs.
 
 Live rendering and performance still need Windows testing. Check long move names, low PP, target selection and returning to Fight in singles and doubles.
 

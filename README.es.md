@@ -2,34 +2,39 @@
 
 <div align="center">
   <img src="docs/media/brand.svg" width="820" alt="Igfer Battle UI para MonMMO">
-  <p><strong>Windows PC · MonMMO 0.2.223 · RC9.8.8-test</strong></p>
+  <p><strong>Windows PC · MonMMO 0.2.223 · RC9.9.1</strong></p>
   <p><a href="#instalación">Instalación</a> · <a href="#en-combate">Funciones</a> · <a href="docs/soporte.md">Solución de problemas</a> · <a href="docs/pruebas.md">Pruebas</a> · <a href="CHANGELOG.es.md">Cambios</a></p>
 </div>
 
-Igfer Battle UI reúne las acciones, los PS y el historial de cada turno en la pantalla de combate de MonMMO. Puedes usarla en individuales, dobles y co-op, y volver a la interfaz original desde **Settings → Display → Battle**.
+# Elige tu movimiento con el campo a la vista
 
-**RC9.8.8-test** · El menú Fight mantiene la cuadrícula 2 × 2. Cada tarjeta muestra el tipo a la izquierda, el multiplicador de efectividad y los PP. El amarillo indica la selección.
+¿Surf también alcanzará a tu compañero? ¿Cuánto recuperó el rival en el último turno? **Igfer Battle UI** reúne los objetivos, los cambios de estadísticas y el historial junto a tus movimientos. En dobles y cooperativo puedes seguir a los cuatro Pokémon sin perder de vista a quién le toca actuar.
 
-![Combate individual con Iron Thorns y Ponyta, menú de acciones a la izquierda y registro a la derecha](docs/media/singles.png)
+**[Descargar para Windows · ZIP](https://github.com/Igfer77/igfer-battle-ui/archive/refs/heads/main.zip)** · [Ayuda](docs/soporte.md) · [Reportar un problema](https://github.com/Igfer77/igfer-battle-ui/issues/new/choose)
 
-> **Antes de instalar**  
-> Esta versión candidata es para pruebas en PC. Comprueba que tu cliente sea **0.2.223**. Si el launcher ya instaló otra versión, conserva el cliente actualizado y espera un parche compatible.
+> Versión candidata para [MonMMO](https://monmmo.com/download) **0.2.223**. Si tu cliente ya cambió de versión, conserva la actualización oficial.
+
+![Combate individual con los movimientos del turno en el registro derecho](docs/media/singles.png)
 
 ## Instalación
 
-1. Abre [Igfer-RC9.8.8-test.html](download/Igfer-RC9.8.8-test.html) y pulsa **Download raw file** en GitHub. Si descargaste el ZIP del repositorio, extráelo y abre el archivo de la carpeta `download`.
-2. Cierra el juego y el launcher. Pulsa **Win + R** y abre la carpeta de instalación habitual.
+1. **Extrae el ZIP** y abre la carpeta `download`. Cierra MonMMO y su launcher.
+2. Pulsa **Win + R**, pega `%LOCALAPPDATA%\MonMMO\game\MonMMO\app` y pulsa Enter. **Copia** `client-0.2.223.jar` a otra carpeta como respaldo. Deja abierta la carpeta `app`.
+3. Abre **Igfer-RC9.9.1.html** en Chrome o Edge. Pulsa **Elegir mi JAR**, selecciona el archivo de `app` y pulsa **Descargar JAR verificado**. El navegador procesa el archivo en tu PC.
+4. Copia el JAR descargado a `app` y confirma el reemplazo. Debe llamarse exactamente `client-0.2.223.jar`. Quita cualquier sufijo como `(1)` antes de copiarlo.
+5. Abre el juego y elige **Settings → Display → Battle → Igfer Battle UI**. Entra en un combate nuevo y mantén **H** para ver el historial.
 
-   ```text
-   %LOCALAPPDATA%\MonMMO\game\MonMMO\app
-   ```
+¿Ya usas Igfer? Sigue los mismos pasos y conserva tu respaldo original. Si el instalador no reconoce el archivo, [revisa la versión](docs/soporte.md).
 
-3. Guarda una copia de `client-0.2.223.jar` fuera de la carpeta del juego. Conserva el original para poder restaurarlo.
-4. Abre el HTML descargado en Chrome o Edge actualizado. Si aparece en inglés, pulsa **Español**. Pulsa **Elegir mi JAR** y selecciona el archivo de tu PC. El parche trabaja localmente y comprueba la versión y el resultado con SHA-256.
-5. Pulsa **Descargar JAR verificado**. Copia el resultado en `app` y confirma el reemplazo. El nombre debe ser exactamente `client-0.2.223.jar`, sin sufijos como `(1)`.
-6. Abre MonMMO, selecciona **Settings → Display → Battle → Igfer Battle UI** y entra en un combate nuevo. Mantén **H** para comprobar que aparece el historial.
+## Qué cambia en la RC9.9.1
 
-El parche reconoce 17 archivos verificados, entre ellos el cliente original, RC9.8.2 y las versiones de prueba hasta RC9.8.7. Cada jugador necesita su propia [instalación de MonMMO](https://monmmo.com/download).
+- **Antes de atacar**, el marco amarillo indica tu objetivo y el cian muestra las alternativas. En ataques de área compatibles, el rojo avisa si tu aliado está dentro del alcance previsto.
+- **Durante el turno**, identifica el clima, el terreno y las barreras por sus iconos. Pasa el cursor sobre cada ficha para consultar detalles.
+- **Después del turno**, revisa el daño y la curación con **H**. Las barras de PS y EXP recuperan la animación de la RC9.8.8.
+
+![Guía de iconos de clima, terreno, trampas, barreras y otros efectos](docs/media/field-hd.png)
+
+La previsión reconoce 31 ataques de área por su nombre en inglés. La efectividad se estima con los tipos visibles. Las habilidades y otros efectos pueden cambiar el resultado. Los movimientos observados dependen de los mensajes en inglés del combate.
 
 ## En combate
 

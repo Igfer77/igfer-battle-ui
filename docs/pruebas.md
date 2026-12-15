@@ -1,12 +1,18 @@
 [English](testing.md) · **Español**
 
-# Validación de RC9.8.8-test
+# Validación de RC9.9.1
 
 [Volver a la guía](../README.es.md) · [Matriz de pruebas en Windows](../tests/pc.csv)
 
+## RC9.9.1 · Laboratorio
+
+Comparamos 450 000 valores de PS con la RC9.8.8 y comprobamos el ancho de EXP en 104 000 casos, incluidas subidas de nivel. Simulamos 1 000 sesiones de 500 fotogramas con cambios de resolución y limpieza entre combates. Las pruebas del instalador se ejecutaron en Node con una página simulada.
+
+Antes de marcar la versión como estable, prueba en Windows una subida de nivel, Surf junto a un aliado, la segunda selección en dobles, el historial con H y la recuperación del archivo original. Comprueba también el modo cooperativo con un compañero que use Classic.
+
 ## Tarjetas de movimientos
 
-Se probaron 268 800 combinaciones de tamaños, nombres, PP y efectividad con métodos extraídos y dependencias simuladas. También se verificaron 602 posiciones de paneles y 249 dibujos de categoría. Las pruebas de regresión simularon 19 200 turnos. El instalador se verificó en ambos idiomas con 17 entradas compatibles.
+Se probaron 268 800 combinaciones de tamaños, nombres, PP y efectividad con métodos extraídos y dependencias simuladas. También se verificaron 602 posiciones de paneles y 249 dibujos de categoría. Las pruebas de regresión simularon 19 200 turnos. El instalador se verificó en ambos idiomas con 20 entradas compatibles.
 
 Falta comprobar la nitidez y el rendimiento en el juego en Windows. En individuales y dobles, revisa nombres largos, PP bajos, selección de objetivo y regreso al menú.
 
