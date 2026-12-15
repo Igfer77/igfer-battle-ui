@@ -26,3 +26,5 @@ Dobles,Usar X Speed en el segundo aliado,Solo cambia Spe de ese aliado,Pendiente
 Ambos,Repetir hasta +6 y cambiar Pokémon,Sin aumento por encima de +6 ni transferencia al sustituto,Pendiente,,
 Ambos,Cancelar el uso o recibir aviso sin efecto,Sin nuevos indicadores,Pendiente,,
 Co-op,Comparar objeto propio y del compañero,Registrar el resultado por jugador y por objetivo,Pendiente,,
+Ambos,Probar nombres largos y PP bajos en Fight,Se distinguen el tipo y los PP sin solaparse con la efectividad,Pendiente,,
+Dobles,Elegir un objetivo y volver a Fight,La selección corresponde al movimiento indicado,Pendiente,,

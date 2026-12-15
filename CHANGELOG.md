@@ -2,6 +2,12 @@
 
 # Changelog
 
+## RC9.8.8-test · Windows · MonMMO 0.2.223
+
+- Move cards now show large type icons on the left, a selection marker and a dedicated PP counter.
+- Type and category icons share a square design. The opponent panel uses less space below the HP bar.
+- The local patcher recognizes 17 input files and verifies its output with SHA-256. [Test notes](docs/testing.md)
+
 ## RC9.8.2 · Windows · MonMMO 0.2.223
 
 - Igfer now matches the item response to the selected Pokémon by ID and updates its stat indicator in singles and doubles.

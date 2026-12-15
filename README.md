@@ -2,20 +2,22 @@
 
 <div align="center">
   <img src="docs/media/brand.svg" width="820" alt="Igfer Battle UI for MonMMO">
-  <p><strong>Windows PC · MonMMO 0.2.223 · RC9.8.2</strong></p>
+  <p><strong>Windows PC · MonMMO 0.2.223 · RC9.8.8-test</strong></p>
   <p><a href="#installation">Installation</a> · <a href="#in-battle">Features</a> · <a href="docs/support.md">Troubleshooting</a> · <a href="docs/testing.md">Testing</a> · <a href="CHANGELOG.md">Changelog</a></p>
 </div>
 
 Igfer Battle UI brings actions, HP and a turn-by-turn log together in MonMMO. Play singles, doubles or co-op and switch back to the original interface under **Settings → Display → Battle**.
 
+**RC9.8.8-test** · Fight keeps its 2 × 2 layout. Each card shows the type on the left, an effectiveness multiplier and a PP counter. Yellow marks your selection.
+
 ![Singles battle showing Iron Thorns and Ponyta, with actions on the left and the log on the right](docs/media/singles.png)
 
 > **Before installing**  
-> This release candidate is for private PC testing. Check that your client is **0.2.223**. If the launcher has updated to another version, keep that client and wait for a compatible patch.
+> This release candidate is for PC testing. Check that your client is **0.2.223**. If the launcher has updated to another version, keep that client and wait for a compatible patch.
 
 ## Installation
 
-1. Open [Igfer-RC9.8.2.html](download/Igfer-RC9.8.2.html) on GitHub and click **Download raw file**. If you used **Code → Download ZIP**, extract the archive and find the HTML file under `download`.
+1. Open [Igfer-RC9.8.8-test.html](download/Igfer-RC9.8.8-test.html) on GitHub and click **Download raw file**. If you used **Code → Download ZIP**, extract the archive and find the HTML file under `download`.
 2. Close the game and launcher. Press **Win + R** and open the default installation folder.
 
    ```text
@@ -27,7 +29,7 @@ Igfer Battle UI brings actions, HP and a turn-by-turn log together in MonMMO. Pl
 5. Click **Download verified JAR**. Copy the result to `app` and confirm replacement. Keep the exact name `client-0.2.223.jar`, removing any suffix such as `(1)`.
 6. Start MonMMO, select **Settings → Display → Battle → Igfer Battle UI** and enter a new battle. Hold **H** to check the history.
 
-The patcher accepts the verified original client and supported Igfer RC9.6, RC9.7, RC9.8 and RC9.8.1 builds. Each player supplies their own [MonMMO installation](https://monmmo.com/download).
+The patcher recognizes 17 verified builds, including the original client, RC9.8.2 and test builds through RC9.8.7. Each player needs their own [MonMMO installation](https://monmmo.com/download).
 
 ## In battle
 
@@ -43,9 +45,9 @@ The patcher accepts the verified original client and supported Igfer RC9.6, RC9.
 | Field and abilities | Field effects, ability announcements with sprites and hover details. |
 | Battle log | Turn history with damage and healing in HP and percentages based on client data. |
 
-![Fight menu with Leech Seed selected, move details and PP](docs/media/fight.png)
+![Preview of the move cards with Seed Bomb selected](docs/media/moves-hd.png)
 
-*Screenshots show an earlier development build. RC9.8.2 includes subsequent updates to the log, Mega Evolution button and shiny markers.*
+*Design preview. Text size varies with the window. The battle screenshot above shows an earlier build.*
 
 ### Reading the log
 

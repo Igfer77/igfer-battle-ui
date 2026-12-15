@@ -2,6 +2,12 @@
 
 # Historial de versiones
 
+## RC9.8.8-test · Windows · MonMMO 0.2.223
+
+- Las tarjetas de movimientos muestran iconos de tipo grandes a la izquierda, un indicador de selección y un recuadro para los PP.
+- Los iconos de tipo y categoría comparten el diseño cuadrado. Se redujo el espacio bajo los PS del rival.
+- El parche local reconoce 17 archivos de entrada y verifica el resultado con SHA-256. [Pruebas](docs/pruebas.md)
+
 ## RC9.8.2 · Windows · MonMMO 0.2.223
 
 - Al recibir el resultado del objeto, Igfer busca al Pokémon seleccionado por su identificador y actualiza su indicador en individuales y dobles.

@@ -1,8 +1,14 @@
 **English** · [Español](pruebas.md)
 
-# RC9.8.2 validation
+# RC9.8.8-test validation
 
 [Back to the guide](../README.md) · [Windows test matrix](../tests/pc-en.csv)
+
+## Move cards
+
+Tests covered 268,800 combinations of dimensions, labels, PP and effectiveness using extracted methods and simulated dependencies. Checks also covered 602 panel placements and 249 category draws. Regression tests simulated 19,200 turns. Both patcher languages were tested with 17 supported inputs.
+
+Live rendering and performance still need Windows testing. Check long move names, low PP, target selection and returning to Fight in singles and doubles.
 
 ## X items in RC9.8.2
 

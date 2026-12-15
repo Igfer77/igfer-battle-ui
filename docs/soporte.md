@@ -16,11 +16,11 @@
 Abre PowerShell en la carpeta que contiene el archivo. Ejecuta el comando correspondiente y compara el resultado completo con [las huellas SHA-256](../SHA256SUMS.txt).
 
 ```powershell
-Get-FileHash .\Igfer-RC9.8.2.html -Algorithm SHA256
+Get-FileHash .\Igfer-RC9.8.8-test.html -Algorithm SHA256
 Get-FileHash .\client-0.2.223.jar -Algorithm SHA256
 ```
 
-El instalador comprueba cada archivo antes de ofrecer la descarga. Hay dos resultados válidos porque el parche conserva la compresión del JAR de partida. Ambos contienen los mismos archivos internos de RC9.8.2.
+El instalador comprueba cada archivo antes de ofrecer la descarga. Hay dos resultados válidos porque el parche conserva la compresión del JAR de partida. Ambos contienen los mismos archivos internos de RC9.8.8-test.
 
 ## El navegador muestra código o rechaza el archivo
 

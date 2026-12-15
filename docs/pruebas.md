@@ -1,8 +1,14 @@
 [English](testing.md) · **Español**
 
-# Validación de RC9.8.2
+# Validación de RC9.8.8-test
 
 [Volver a la guía](../README.es.md) · [Matriz de pruebas en Windows](../tests/pc.csv)
+
+## Tarjetas de movimientos
+
+Se probaron 268 800 combinaciones de tamaños, nombres, PP y efectividad con métodos extraídos y dependencias simuladas. También se verificaron 602 posiciones de paneles y 249 dibujos de categoría. Las pruebas de regresión simularon 19 200 turnos. El instalador se verificó en ambos idiomas con 17 entradas compatibles.
+
+Falta comprobar la nitidez y el rendimiento en el juego en Windows. En individuales y dobles, revisa nombres largos, PP bajos, selección de objetivo y regreso al menú.
 
 ## Objetos X en RC9.8.2
 

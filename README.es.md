@@ -2,11 +2,13 @@
 
 <div align="center">
   <img src="docs/media/brand.svg" width="820" alt="Igfer Battle UI para MonMMO">
-  <p><strong>Windows PC · MonMMO 0.2.223 · RC9.8.2</strong></p>
+  <p><strong>Windows PC · MonMMO 0.2.223 · RC9.8.8-test</strong></p>
   <p><a href="#instalación">Instalación</a> · <a href="#en-combate">Funciones</a> · <a href="docs/soporte.md">Solución de problemas</a> · <a href="docs/pruebas.md">Pruebas</a> · <a href="CHANGELOG.es.md">Cambios</a></p>
 </div>
 
 Igfer Battle UI reúne las acciones, los PS y el historial de cada turno en la pantalla de combate de MonMMO. Puedes usarla en individuales, dobles y co-op, y volver a la interfaz original desde **Settings → Display → Battle**.
+
+**RC9.8.8-test** · El menú Fight mantiene la cuadrícula 2 × 2. Cada tarjeta muestra el tipo a la izquierda, el multiplicador de efectividad y los PP. El amarillo indica la selección.
 
 ![Combate individual con Iron Thorns y Ponyta, menú de acciones a la izquierda y registro a la derecha](docs/media/singles.png)
 
@@ -15,7 +17,7 @@ Igfer Battle UI reúne las acciones, los PS y el historial de cada turno en la p
 
 ## Instalación
 
-1. Abre [Igfer-RC9.8.2.html](download/Igfer-RC9.8.2.html) y pulsa **Download raw file** en GitHub. Si descargaste el ZIP del repositorio, extráelo y abre el archivo de la carpeta `download`.
+1. Abre [Igfer-RC9.8.8-test.html](download/Igfer-RC9.8.8-test.html) y pulsa **Download raw file** en GitHub. Si descargaste el ZIP del repositorio, extráelo y abre el archivo de la carpeta `download`.
 2. Cierra el juego y el launcher. Pulsa **Win + R** y abre la carpeta de instalación habitual.
 
    ```text
@@ -27,7 +29,7 @@ Igfer Battle UI reúne las acciones, los PS y el historial de cada turno en la p
 5. Pulsa **Descargar JAR verificado**. Copia el resultado en `app` y confirma el reemplazo. El nombre debe ser exactamente `client-0.2.223.jar`, sin sufijos como `(1)`.
 6. Abre MonMMO, selecciona **Settings → Display → Battle → Igfer Battle UI** y entra en un combate nuevo. Mantén **H** para comprobar que aparece el historial.
 
-El parche acepta el cliente original verificado y las versiones compatibles de Igfer RC9.6, RC9.7, RC9.8 y RC9.8.1. El repositorio distribuye el parche. Cada jugador aporta su propia instalación de [MonMMO](https://monmmo.com/download).
+El parche reconoce 17 archivos verificados, entre ellos el cliente original, RC9.8.2 y las versiones de prueba hasta RC9.8.7. Cada jugador necesita su propia [instalación de MonMMO](https://monmmo.com/download).
 
 ## En combate
 
@@ -43,9 +45,9 @@ El parche acepta el cliente original verificado y las versiones compatibles de I
 | Campo y habilidades | Indicadores de efectos, avisos con sprite y detalles al pasar el cursor. |
 | Battle Log | Acciones por turno, daño y recuperación en números y porcentajes según la información que comunica el cliente. |
 
-![Vista de Fight con Leech Seed seleccionado, información del movimiento y PP](docs/media/fight.png)
+![Vista previa de las tarjetas de movimientos](docs/media/moves-hd.png)
 
-*Las capturas corresponden a una versión de desarrollo anterior. La RC9.8.2 incluye mejoras posteriores en el historial, el botón de Mega Evolución y los indicadores shiny.*
+*Vista previa del diseño. El tamaño del texto depende de la ventana. La captura de combate superior corresponde a una versión anterior.*
 
 ### Cómo leer el historial
 
