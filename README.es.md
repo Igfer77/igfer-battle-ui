@@ -3,7 +3,7 @@
 <div align="center">
   <img src="docs/media/brand.svg" width="820" alt="Igfer Battle UI para MonMMO">
   <p><strong>Windows PC · MonMMO 0.2.223 · RC9.9.1</strong></p>
-  <p><a href="#instalación">Instalación</a> · <a href="#en-combate">Funciones</a> · <a href="docs/soporte.md">Solución de problemas</a> · <a href="docs/pruebas.md">Pruebas</a> · <a href="CHANGELOG.es.md">Cambios</a></p>
+  <p><a href="#la-rc991-en-combate">Prototipos</a> · <a href="#instalación">Instalación</a> · <a href="#en-combate">Funciones</a> · <a href="docs/soporte.md">Solución de problemas</a> · <a href="docs/pruebas.md">Pruebas</a> · <a href="CHANGELOG.es.md">Cambios</a></p>
 </div>
 
 # Elige tu movimiento con el campo a la vista
@@ -14,7 +14,21 @@
 
 > Versión candidata para [MonMMO](https://monmmo.com/download) **0.2.223**. Si tu cliente ya cambió de versión, conserva la actualización oficial.
 
-![Combate individual con los movimientos del turno en el registro derecho](docs/media/singles.png)
+## La RC9.9.1 en combate
+
+*Prototipos con los iconos de la versión actual y datos de ejemplo. Omitimos el escenario y los personajes para que puedas leer los paneles.*
+
+**Individuales · ¿Cuántos PS perdiste realmente?** Blastoise recibe 36 PS de daño y recupera 9 con Restos. El registro separa ambos efectos y muestra el porcentaje de cada uno.
+
+![Prototipo de individuales con PS, lluvia y registro de daño y curación](docs/media/singles-991.png)
+
+**Movimientos · Compara antes de elegir.** Contra Arcanine, Surf hace daño supereficaz y conserva 13 de 15 PP. A la derecha puedes consultar potencia, precisión y categoría.
+
+![Prototipo del menú Fight con Surf seleccionado y sus detalles](docs/media/moves-991.png)
+
+**Dobles y cooperativo · ¿Vale la pena usar Surf?** Rhydon es vulnerable al agua (×4) y Gyarados la resiste (×0.5). El marco rojo avisa que tu propio Arcanine también está en el área (×2).
+
+![Prototipo de dobles con dos rivales en cian y el aviso Ally in range sobre Arcanine](docs/media/doubles-991.png)
 
 ## Instalación
 
@@ -49,10 +63,6 @@ La previsión reconoce 31 ataques de área por su nombre en inglés. La efectivi
 | Estadísticas | Aumentos en verde y reducciones en rojo. En dobles con muchos cambios se muestran las etapas compactas. |
 | Campo y habilidades | Indicadores de efectos, avisos con sprite y detalles al pasar el cursor. |
 | Battle Log | Acciones por turno, daño y recuperación en números y porcentajes según la información que comunica el cliente. |
-
-![Vista previa de las tarjetas de movimientos](docs/media/moves-hd.png)
-
-*Vista previa del diseño. El tamaño del texto depende de la ventana. La captura de combate superior corresponde a una versión anterior.*
 
 ### Cómo leer el historial
 

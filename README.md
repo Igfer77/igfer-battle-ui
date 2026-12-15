@@ -3,7 +3,7 @@
 <div align="center">
   <img src="docs/media/brand.svg" width="820" alt="Igfer Battle UI for MonMMO">
   <p><strong>Windows PC · MonMMO 0.2.223 · RC9.9.1</strong></p>
-  <p><a href="#installation">Installation</a> · <a href="#in-battle">Features</a> · <a href="docs/support.md">Troubleshooting</a> · <a href="docs/testing.md">Testing</a> · <a href="CHANGELOG.md">Changelog</a></p>
+  <p><a href="#rc991-in-action">Previews</a> · <a href="#installation">Installation</a> · <a href="#in-battle">Features</a> · <a href="docs/support.md">Troubleshooting</a> · <a href="docs/testing.md">Testing</a> · <a href="CHANGELOG.md">Changelog</a></p>
 </div>
 
 # See the field before you pick a move
@@ -14,7 +14,21 @@ Will Surf hit your teammate? How much HP did your opponent recover last turn? **
 
 > Release candidate for [MonMMO](https://monmmo.com/download) **0.2.223**. If your launcher has moved to a newer version, keep the official update.
 
-![Singles battle with the turn log beside the action menu](docs/media/singles.png)
+## RC9.9.1 in action
+
+*These prototypes use icons from the current build and sample battle data. The arena and characters are omitted to keep the panels easy to read.*
+
+**Singles · How much HP did you actually lose?** Blastoise takes 36 damage and recovers 9 HP with Leftovers. The log breaks out both events with their percentages.
+
+![Singles prototype with HP, rain and a color-coded damage and healing log](docs/media/singles-991.png)
+
+**Fight · Compare moves before you commit.** Surf is super effective against Arcanine and has 13 of 15 PP left. Check power, accuracy and category in the panel on the right.
+
+![Fight prototype with Surf selected and its move details](docs/media/moves-991.png)
+
+**Doubles and co-op · Is Surf worth the risk?** Rhydon is weak to Water (×4) and Gyarados resists it (×0.5). The red outline warns that your own Arcanine is in range too (×2).
+
+![Doubles prototype with both opponents in cyan and a red Ally in range warning above Arcanine](docs/media/doubles-991.png)
 
 ## Installation
 
@@ -49,10 +63,6 @@ Spread previews recognize 31 moves by English name. Effectiveness uses visible t
 | Stat changes | Green boosts and red drops. Compact stage labels keep crowded doubles cards readable. |
 | Field and abilities | Field effects, ability announcements with sprites and hover details. |
 | Battle log | Turn history with damage and healing in HP and percentages based on client data. |
-
-![Preview of the move cards with Seed Bomb selected](docs/media/moves-hd.png)
-
-*Design preview. Text size varies with the window. The battle screenshot above shows an earlier build.*
 
 ### Reading the log
 
