@@ -11,20 +11,13 @@
 3. Enable file extensions in Explorer. Confirm that `client-0.2.223.jar` is in the active installation's `app` folder.
 4. If the launcher updated the client, keep the official update and wait for a matching patch. Never rename another client to force compatibility.
 
-## Verify a download
+## Verify the download
 
-Open PowerShell in the folder containing the file. Run the relevant command and compare the complete result with [SHA-256 checksums](../SHA256SUMS.txt).
+Open PowerShell in the download folder and compare the result with [SHA-256](../SHA256SUMS.txt). If it differs, keep your original and [download the JAR again](https://github.com/Igfer77/igfer-battle-ui/raw/refs/heads/main/client-0.2.223.jar).
 
 ```powershell
-Get-FileHash .\Igfer-RC9.9.1.html -Algorithm SHA256
 Get-FileHash .\client-0.2.223.jar -Algorithm SHA256
 ```
-
-The patcher verifies each output before offering the download. Two valid hashes reflect differences in JAR compression. Both builds contain the same RC9.9.1 files.
-
-## The browser shows code or rejects the file
-
-Use **Code → Download ZIP** on GitHub. Extract the archive and open the HTML file under `download` in an updated Chrome or Edge browser. Select an extracted, supported JAR. Keep your current installation if verification fails.
 
 ## The game crashes
 

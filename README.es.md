@@ -2,19 +2,25 @@
 
 <div align="center">
   <img src="docs/media/brand.svg" width="820" alt="Igfer Battle UI para MonMMO">
-  <p><strong>Windows PC · MonMMO 0.2.223 · RC9.9.1</strong></p>
-  <p><a href="#la-rc991-en-combate">Prototipos</a> · <a href="#instalación">Instalación</a> · <a href="#en-combate">Funciones</a> · <a href="docs/soporte.md">Solución de problemas</a> · <a href="docs/pruebas.md">Pruebas</a> · <a href="CHANGELOG.es.md">Cambios</a></p>
 </div>
 
-# Elige tu movimiento con el campo a la vista
+## [Descargar client-0.2.223.jar](https://github.com/Igfer77/igfer-battle-ui/raw/refs/heads/main/client-0.2.223.jar)
+
+**Windows · Igfer Battle UI RC9.9.2 · 17.45 MB**
+
+Solo para **MonMMO 0.2.223**. Si en tu carpeta aparece otra versión, conserva el cliente oficial.
+
+### Instalación
+
+1. Cierra MonMMO y el launcher. Pulsa **Win + R**, pega `%LOCALAPPDATA%\MonMMO\game\MonMMO\app` y pulsa Enter.
+2. Guarda una copia del original fuera de `app`. Reemplaza `client-0.2.223.jar` con el archivo descargado. Conserva el nombre exacto, sin `(1)`.
+3. Abre el juego y elige **Settings → Display → Battle → Igfer Battle UI**. Entra en un combate y mantén **H** para ver el historial.
+
+[Ayuda](docs/soporte.md) · [SHA-256](SHA256SUMS.txt) · [Pruebas](docs/pruebas.md) · [Cambios](CHANGELOG.es.md)
 
 ¿Surf también alcanzará a tu compañero? ¿Cuánto recuperó el rival en el último turno? **Igfer Battle UI** reúne los objetivos, los cambios de estadísticas y el historial junto a tus movimientos. En dobles y cooperativo puedes seguir a los cuatro Pokémon sin perder de vista a quién le toca actuar.
 
-**[Descargar para Windows · ZIP](https://github.com/Igfer77/igfer-battle-ui/archive/refs/heads/main.zip)** · [Ayuda](docs/soporte.md) · [Reportar un problema](https://github.com/Igfer77/igfer-battle-ui/issues/new/choose)
-
-> Versión candidata para [MonMMO](https://monmmo.com/download) **0.2.223**. Si tu cliente ya cambió de versión, conserva la actualización oficial.
-
-## La RC9.9.1 en combate
+## La RC9.9.2 en combate
 
 *Prototipos con los iconos de la versión actual y datos de ejemplo. Omitimos el escenario y los personajes para que puedas leer los paneles.*
 
@@ -29,26 +35,6 @@
 **Dobles y cooperativo · ¿Vale la pena usar Surf?** Rhydon es vulnerable al agua (×4) y Gyarados la resiste (×0.5). El marco rojo avisa que tu propio Arcanine también está en el área (×2).
 
 ![Prototipo de dobles con dos rivales en cian y el aviso Ally in range sobre Arcanine](docs/media/doubles-991.png)
-
-## Instalación
-
-1. **Extrae el ZIP** y abre la carpeta `download`. Cierra MonMMO y su launcher.
-2. Pulsa **Win + R**, pega `%LOCALAPPDATA%\MonMMO\game\MonMMO\app` y pulsa Enter. **Copia** `client-0.2.223.jar` a otra carpeta como respaldo. Deja abierta la carpeta `app`.
-3. Abre **Igfer-RC9.9.1.html** en Chrome o Edge. Pulsa **Elegir mi JAR**, selecciona el archivo de `app` y pulsa **Descargar JAR verificado**. El navegador procesa el archivo en tu PC.
-4. Copia el JAR descargado a `app` y confirma el reemplazo. Debe llamarse exactamente `client-0.2.223.jar`. Quita cualquier sufijo como `(1)` antes de copiarlo.
-5. Abre el juego y elige **Settings → Display → Battle → Igfer Battle UI**. Entra en un combate nuevo y mantén **H** para ver el historial.
-
-¿Ya usas Igfer? Sigue los mismos pasos y conserva tu respaldo original. Si el instalador no reconoce el archivo, [revisa la versión](docs/soporte.md).
-
-## Qué cambia en la RC9.9.1
-
-- **Antes de atacar**, el marco amarillo indica tu objetivo y el cian muestra las alternativas. En ataques de área compatibles, el rojo avisa si tu aliado está dentro del alcance previsto.
-- **Durante el turno**, identifica el clima, el terreno y las barreras por sus iconos. Pasa el cursor sobre cada ficha para consultar detalles.
-- **Después del turno**, revisa el daño y la curación con **H**. Las barras de PS y EXP recuperan la animación de la RC9.8.8.
-
-![Guía de iconos de clima, terreno, trampas, barreras y otros efectos](docs/media/field-hd.png)
-
-La previsión reconoce 31 ataques de área por su nombre en inglés. La efectividad se estima con los tipos visibles. Las habilidades y otros efectos pueden cambiar el resultado. Los movimientos observados dependen de los mensajes en inglés del combate.
 
 ## En combate
 
@@ -74,4 +60,4 @@ Para cambiar de estilo, elige **Classic** o **TestMMO** y abre otro combate. Par
 
 ---
 
-Proyecto comunitario de **Igfer77**. Sin afiliación oficial con MonMMO. Esta distribución para PC no incluye ROM, credenciales ni el cliente completo. Android queda fuera de esta versión.
+Mod comunitario de **Igfer77** para PC. La descarga contiene el cliente modificado. Sin afiliación oficial con MonMMO.

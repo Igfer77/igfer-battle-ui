@@ -2,6 +2,10 @@
 
 # Historial de versiones
 
+## RC9.9.2 · Windows · MonMMO 0.2.223
+
+Descarga directa de un único JAR. La interfaz reutiliza las medidas del texto y los nombres de Pokémon shiny. También conserva datos de varios Pokémon cuando sus identificadores coinciden en la caché. Las animaciones de PS y EXP se mantienen.
+
 ## RC9.9.1 · Windows · MonMMO 0.2.223
 
 Versión candidata. [Instalación](README.es.md#instalación) · [Pruebas y límites](docs/pruebas.md)

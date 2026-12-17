@@ -1,20 +1,14 @@
 [English](testing.md) · **Español**
 
-# Validación de RC9.9.1
+# Validación de RC9.9.2
 
 [Volver a la guía](../README.es.md) · [Matriz de pruebas en Windows](../tests/pc.csv)
 
-## RC9.9.1 · Laboratorio
+## RC9.9.2
 
-Comparamos 450 000 valores de PS con la RC9.8.8 y comprobamos el ancho de EXP en 104 000 casos, incluidas subidas de nivel. Simulamos 1 000 sesiones de 500 fotogramas con cambios de resolución y limpieza entre combates. Las pruebas del instalador se ejecutaron en Node con una página simulada.
+La interfaz reutiliza las medidas del texto y los nombres de Pokémon shiny. También conserva datos de varios Pokémon cuando sus identificadores coinciden en la caché. Las animaciones de PS y EXP se mantienen.
 
-Antes de marcar la versión como estable, prueba en Windows una subida de nivel, Surf junto a un aliado, la segunda selección en dobles, el historial con H y la recuperación del archivo original. Comprueba también el modo cooperativo con un compañero que use Classic.
-
-## Tarjetas de movimientos
-
-Se probaron 268 800 combinaciones de tamaños, nombres, PP y efectividad con métodos extraídos y dependencias simuladas. También se verificaron 602 posiciones de paneles y 249 dibujos de categoría. Las pruebas de regresión simularon 19 200 turnos. El instalador se verificó en ambos idiomas con 20 entradas compatibles.
-
-Falta comprobar la nitidez y el rendimiento en el juego en Windows. En individuales y dobles, revisa nombres largos, PP bajos, selección de objetivo y regreso al menú.
+Se simularon 19.200 turnos, 500.000 fotogramas en 1.000 sesiones y 268.800 configuraciones de movimientos. Se contrastaron 450.000 valores de PS y 104.000 casos de EXP. En una prueba específica con cuatro nombres shiny, cuatro anchos y cuatro identificadores en conflicto, la mediana de memoria asignada por ciclo pasó de 1.904 a menos de 1 byte. La prueba general mantuvo 15,28 bytes por fotograma simulado. Estas cifras no miden los FPS del juego.
 
 ## Objetos X en RC9.8.2
 
@@ -42,9 +36,9 @@ Usa una copia del CSV por equipo. Anota en cada fila el resultado, resolución y
 
 Antes de marcar la versión como estable, revisa los resultados con el cliente en línea. Prioriza bloqueos, acciones enviadas al objetivo incorrecto, pérdida del turno del segundo aliado y fallos al restaurar el cliente. Las simulaciones no miden FPS, conexión al servidor ni la apariencia final en cada GPU.
 
-## Verificación local del JAR generado
+## Verificación local del JAR descargado
 
-Con Python 3, desde la raíz del repositorio, indica la ruta del archivo que produjo el instalador.
+Con Python 3, desde la raíz del repositorio, indica la ruta del JAR descargado.
 
 ```powershell
 py tests/verificar.py "C:\ruta\client-0.2.223.jar"

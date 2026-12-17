@@ -1,20 +1,14 @@
 **English** · [Español](pruebas.md)
 
-# RC9.9.1 validation
+# RC9.9.2 validation
 
 [Back to the guide](../README.md) · [Windows test matrix](../tests/pc-en.csv)
 
-## RC9.9.1 · Lab checks
+## RC9.9.2
 
-We matched 450,000 HP values against RC9.8.8 and checked EXP bar widths in 104,000 cases including level transitions. We simulated 1,000 sessions of 500 frames with resizing and cleanup between battles. Patcher tests ran in Node with a simulated page.
+The interface reuses text measurements and shiny Pokémon names. It also keeps multiple Pokémon in the cache when their IDs map to the same slot. HP and EXP animations stay the same.
 
-Before marking this build stable, test a level-up, Surf alongside an ally, the second target in doubles, H history and backup recovery on Windows. Include a co-op partner using Classic.
-
-## Move cards
-
-Tests covered 268,800 combinations of dimensions, labels, PP and effectiveness using extracted methods and simulated dependencies. Checks also covered 602 panel placements and 249 category draws. Regression tests simulated 19,200 turns. Both patcher languages were tested with 20 supported inputs.
-
-Live rendering and performance still need Windows testing. Check long move names, low PP, target selection and returning to Fight in singles and doubles.
+Simulations covered 19,200 turns, 500,000 frames across 1,000 sessions and 268,800 move layouts. Checks included 450,000 HP values and 104,000 EXP cases. In a targeted benchmark with four shiny names, four text widths and four colliding IDs, median allocations fell from 1,904 bytes per cycle to under one byte. The general test stayed at 15.28 bytes per simulated frame. These figures do not measure in-game FPS.
 
 ## X items in RC9.8.2
 
@@ -44,7 +38,7 @@ Review live results before marking the build stable. Prioritize crashes, incorre
 
 ## Local verification
 
-From the repository root, use Python 3 to check a generated JAR.
+From the repository root, use Python 3 to check the downloaded JAR.
 
 ```powershell
 py tests/verificar.py "C:\path\client-0.2.223.jar"

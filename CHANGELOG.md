@@ -2,6 +2,10 @@
 
 # Changelog
 
+## RC9.9.2 · Windows · MonMMO 0.2.223
+
+Direct download of a single JAR. The interface reuses text measurements and shiny Pokémon names. It also keeps multiple Pokémon in the cache when their IDs map to the same slot. HP and EXP animations stay the same.
+
 ## RC9.9.1 · Windows · MonMMO 0.2.223
 
 Release candidate. [Installation](README.md#installation) · [Testing and limitations](docs/testing.md)
