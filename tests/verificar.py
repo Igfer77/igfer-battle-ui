@@ -10,10 +10,10 @@ parser.add_argument("jar", type=Path)
 args = parser.parse_args()
 entries = [line.split() for line in (root / "SHA256SUMS.txt").read_text().splitlines()]
 if sha256(args.jar.read_bytes()).hexdigest() != entries[0][0]:
-    raise SystemExit("El JAR no coincide con RC9.9.2.")
+    raise SystemExit("El JAR no coincide con 1.0 RC1.")
 with ZipFile(args.jar) as jar:
     if jar.testzip():
         raise SystemExit("Archivo dañado.")
-    for item in ["igferTypes.png", "ch.class", "Igfer.class", "igferStar.png", "igferField.png", "novaGender.png", "nova-stats.png"]:
+    for item in ["igferTypes.png", "ch.class", "de.class", "Polish.class", "Igfer.class", "igferStar.png", "igferField.png", "novaGender.png", "nova-stats.png"]:
         jar.getinfo("com/monmmo/client/z/b/" + item)
-print("RC9.9.2 verificada. El cliente no se ha ejecutado.")
+print("1.0 RC1 verificada. El cliente no se ha ejecutado.")

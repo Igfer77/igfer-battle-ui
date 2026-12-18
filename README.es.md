@@ -4,23 +4,25 @@
   <img src="docs/media/brand.svg" width="820" alt="Igfer Battle UI para MonMMO">
 </div>
 
-## [Descargar client-0.2.223.jar](https://github.com/Igfer77/igfer-battle-ui/raw/refs/heads/main/client-0.2.223.jar)
+## [Descargar client-0.2.224.jar](https://raw.githubusercontent.com/Igfer77/igfer-battle-ui/586766086f3779e5f1a4eeb364cd089bd83ed5d5/client-0.2.224.jar)
 
-**Windows · Igfer Battle UI RC9.9.2 · 17.45 MB**
+**Windows · Igfer Battle UI 1.0 RC1 · 17.73 MB**
 
-Solo para **MonMMO 0.2.223**. Si en tu carpeta aparece otra versión, conserva el cliente oficial.
+Solo para **MonMMO 0.2.224**. Si en tu carpeta aparece otra versión, conserva el cliente oficial.
 
 ### Instalación
 
 1. Cierra MonMMO y el launcher. Pulsa **Win + R**, pega `%LOCALAPPDATA%\MonMMO\game\MonMMO\app` y pulsa Enter.
-2. Guarda una copia del original fuera de `app`. Reemplaza `client-0.2.223.jar` con el archivo descargado. Conserva el nombre exacto, sin `(1)`.
-3. Abre el juego y elige **Settings → Display → Battle → Igfer Battle UI**. Entra en un combate y mantén **H** para ver el historial.
+2. Guarda una copia del original fuera de `app`. Reemplaza `client-0.2.224.jar` con el archivo descargado. Conserva el nombre exacto, sin `(1)`.
+3. Abre el juego. En **Settings → Display → Battle**, usa las flechas para elegir **Igfer Battle UI**. Entra en un combate y mantén **H** para ver el historial.
 
 [Ayuda](docs/soporte.md) · [SHA-256](SHA256SUMS.txt) · [Pruebas](docs/pruebas.md) · [Cambios](CHANGELOG.es.md)
 
 ¿Surf también alcanzará a tu compañero? ¿Cuánto recuperó el rival en el último turno? **Igfer Battle UI** reúne los objetivos, los cambios de estadísticas y el historial junto a tus movimientos. En dobles y cooperativo puedes seguir a los cuatro Pokémon sin perder de vista a quién le toca actuar.
 
-## La RC9.9.2 en combate
+En dobles, el borde dorado identifica al Pokémon que elige acción. Mantén **H** para revisar el daño y la recuperación de cada equipo por turno. Cuando se acumulan cambios de estadísticas, el panel prioriza los más importantes y conserva el detalle al pasar el cursor.
+
+## Vista previa del combate
 
 *Prototipos con los iconos de la versión actual y datos de ejemplo. Omitimos el escenario y los personajes para que puedas leer los paneles.*
 

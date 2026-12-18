@@ -1,10 +1,14 @@
 [English](testing.md) · **Español**
 
-# Validación de RC9.9.2
+# Validación de 1.0 RC1
 
 [Volver a la guía](../README.es.md) · [Matriz de pruebas en Windows](../tests/pc.csv)
 
-## RC9.9.2
+## 1.0 RC1 · Windows · MonMMO 0.2.224
+
+Las simulaciones cubrieron 500.000 fotogramas, 50.000 combinaciones de estadísticas y 3.500 turnos de historial. Se verificó el selector de interfaz. Queda por validar el renderizado en Windows y los combates en línea, incluidos dobles y cooperativo.
+
+## RC9.9.2 · MonMMO 0.2.223
 
 La interfaz reutiliza las medidas del texto y los nombres de Pokémon shiny. También conserva datos de varios Pokémon cuando sus identificadores coinciden en la caché. Las animaciones de PS y EXP se mantienen.
 
@@ -41,7 +45,7 @@ Antes de marcar la versión como estable, revisa los resultados con el cliente e
 Con Python 3, desde la raíz del repositorio, indica la ruta del JAR descargado.
 
 ```powershell
-py tests/verificar.py "C:\ruta\client-0.2.223.jar"
+py tests/verificar.py "C:\ruta\client-0.2.224.jar"
 ```
 
 La prueba lee el archivo sin ejecutarlo. Comprueba su huella, integridad y componentes principales.

@@ -2,6 +2,12 @@
 
 # Historial de versiones
 
+## 1.0 RC1 · Windows · MonMMO 0.2.224
+
+En dobles, el borde dorado identifica al Pokémon que elige acción. Mantén **H** para revisar el daño y la recuperación de cada equipo por turno. Cuando se acumulan cambios de estadísticas, el panel prioriza los más importantes y conserva el detalle al pasar el cursor.
+
+Se adaptaron los menús de movimientos y objetivos al cliente 0.2.224. Se mantienen las animaciones de PS y EXP.
+
 ## RC9.9.2 · Windows · MonMMO 0.2.223
 
 Descarga directa de un único JAR. La interfaz reutiliza las medidas del texto y los nombres de Pokémon shiny. También conserva datos de varios Pokémon cuando sus identificadores coinciden en la caché. Las animaciones de PS y EXP se mantienen.

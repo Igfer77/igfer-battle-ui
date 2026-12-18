@@ -2,6 +2,12 @@
 
 # Changelog
 
+## 1.0 RC1 · Windows · MonMMO 0.2.224
+
+In doubles, a gold border shows which Pokémon is choosing its action. Hold **H** to see damage and healing totals for each side by turn. Crowded stat panels highlight the strongest changes and keep the full breakdown on hover.
+
+Updated move and target selection for the 0.2.224 client. HP and EXP animations are unchanged.
+
 ## RC9.9.2 · Windows · MonMMO 0.2.223
 
 Direct download of a single JAR. The interface reuses text measurements and shiny Pokémon names. It also keeps multiple Pokémon in the cache when their IDs map to the same slot. HP and EXP animations stay the same.

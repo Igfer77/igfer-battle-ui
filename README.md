@@ -4,23 +4,25 @@
   <img src="docs/media/brand.svg" width="820" alt="Igfer Battle UI for MonMMO">
 </div>
 
-## [Download client-0.2.223.jar](https://github.com/Igfer77/igfer-battle-ui/raw/refs/heads/main/client-0.2.223.jar)
+## [Download client-0.2.224.jar](https://raw.githubusercontent.com/Igfer77/igfer-battle-ui/586766086f3779e5f1a4eeb364cd089bd83ed5d5/client-0.2.224.jar)
 
-**Windows · Igfer Battle UI RC9.9.2 · 17.45 MB**
+**Windows · Igfer Battle UI 1.0 RC1 · 17.73 MB**
 
-For **MonMMO 0.2.223** only. If your folder shows a different version, keep the official client.
+For **MonMMO 0.2.224** only. If your folder shows a different version, keep the official client.
 
 ### Installation
 
 1. Close MonMMO and its launcher. Press **Win + R**, paste `%LOCALAPPDATA%\MonMMO\game\MonMMO\app` and press Enter.
-2. Back up the original outside `app`. Replace `client-0.2.223.jar` with the downloaded file. Keep the exact name, without `(1)`.
-3. Start the game and select **Settings → Display → Battle → Igfer Battle UI**. Enter a battle and hold **H** for history.
+2. Back up the original outside `app`. Replace `client-0.2.224.jar` with the downloaded file. Keep the exact name, without `(1)`.
+3. Start the game and use the arrows to select **Settings → Display → Battle → Igfer Battle UI**. Enter a battle and hold **H** for history.
 
 [Help](docs/support.md) · [SHA-256](SHA256SUMS.txt) · [Testing](docs/testing.md) · [Changelog](CHANGELOG.md)
 
 Will Surf hit your teammate? How much HP did your opponent recover last turn? **Igfer Battle UI** puts target previews, stat changes and a turn-by-turn log next to your moves. In doubles and co-op, track all four Pokémon and see who acts next.
 
-## RC9.9.2 in action
+In doubles, a gold border shows which Pokémon is choosing its action. Hold **H** to see damage and healing totals for each side by turn. Crowded stat panels highlight the strongest changes and keep the full breakdown on hover.
+
+## Battle previews
 
 *These prototypes use icons from the current build and sample battle data. The arena and characters are omitted to keep the panels easy to read.*
 

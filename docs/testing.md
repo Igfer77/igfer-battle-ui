@@ -1,10 +1,14 @@
 **English** · [Español](pruebas.md)
 
-# RC9.9.2 validation
+# 1.0 RC1 validation
 
 [Back to the guide](../README.md) · [Windows test matrix](../tests/pc-en.csv)
 
-## RC9.9.2
+## 1.0 RC1 · Windows · MonMMO 0.2.224
+
+Simulations covered 500,000 frames, 50,000 stat combinations and 3,500 turns of history. The interface selector passed its test. Windows rendering and live battles, including doubles and co-op, still need validation.
+
+## RC9.9.2 · MonMMO 0.2.223
 
 The interface reuses text measurements and shiny Pokémon names. It also keeps multiple Pokémon in the cache when their IDs map to the same slot. HP and EXP animations stay the same.
 
@@ -41,7 +45,7 @@ Review live results before marking the build stable. Prioritize crashes, incorre
 From the repository root, use Python 3 to check the downloaded JAR.
 
 ```powershell
-py tests/verificar.py "C:\path\client-0.2.223.jar"
+py tests/verificar.py "C:\path\client-0.2.224.jar"
 ```
 
 The script checks hashes, archive integrity and key components without running the client.
