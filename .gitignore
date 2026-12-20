@@ -1,5 +1,5 @@
 *.jar
-!/client-0.2.224.jar
+!/client-0.2.226.jar
 *.apk
 *.zip
 *.gba

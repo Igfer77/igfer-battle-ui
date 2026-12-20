@@ -2,6 +2,10 @@
 
 # Historial de versiones
 
+## Windows · MonMMO 0.2.226
+
+Versión para el cliente 0.2.226 con el menú de cambio de Pokémon y el resumen compacto de estadísticas al subir de nivel. La guía incluye tres capturas reales del juego.
+
 ## 1.0 RC1 · Windows · MonMMO 0.2.224
 
 En dobles, el borde dorado identifica al Pokémon que elige acción. Mantén **H** para revisar el daño y la recuperación de cada equipo por turno. Cuando se acumulan cambios de estadísticas, el panel prioriza los más importantes y conserva el detalle al pasar el cursor.

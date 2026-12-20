@@ -4,16 +4,16 @@
   <img src="docs/media/brand.svg" width="820" alt="Igfer Battle UI for MonMMO">
 </div>
 
-## [Download client-0.2.224.jar](https://raw.githubusercontent.com/Igfer77/igfer-battle-ui/586766086f3779e5f1a4eeb364cd089bd83ed5d5/client-0.2.224.jar)
+## [Download client-0.2.226.jar](https://raw.githubusercontent.com/Igfer77/igfer-battle-ui/5c8f67638f16a14c9e8f526c43645becaa50b303/client-0.2.226.jar)
 
-**Windows · Igfer Battle UI 1.0 RC1 · 17.73 MB**
+**Windows · Igfer Battle UI · 17.76 MB**
 
-For **MonMMO 0.2.224** only. If your folder shows a different version, keep the official client.
+For **MonMMO 0.2.226** only. If your folder shows a different version, keep the official client.
 
 ### Installation
 
 1. Close MonMMO and its launcher. Press **Win + R**, paste `%LOCALAPPDATA%\MonMMO\game\MonMMO\app` and press Enter.
-2. Back up the original outside `app`. Replace `client-0.2.224.jar` with the downloaded file. Keep the exact name, without `(1)`.
+2. Back up the original outside `app`. Replace `client-0.2.226.jar` with the downloaded file. Keep the exact name, without `(1)`.
 3. Start the game and use the arrows to select **Settings → Display → Battle → Igfer Battle UI**. Enter a battle and hold **H** for history.
 
 [Help](docs/support.md) · [SHA-256](SHA256SUMS.txt) · [Testing](docs/testing.md) · [Changelog](CHANGELOG.md)
@@ -42,6 +42,8 @@ In doubles, a gold border shows which Pokémon is choosing its action. Hold **H*
 | --- | --- |
 | Singles | Animated HP, percentage, EXP, level, gender, status, types and a gold star for shiny Pokémon. |
 | Doubles and co-op | Horizontal cards for each slot. Allies sit at bottom left, opponents at top right, with Poké Balls along the outer edges. |
+| Party | Check HP, moves, PP and ability before switching Pokémon. |
+| Level up | A compact panel shows each new stat value and how much it increased. |
 | Fight | Type, category, power, accuracy, priority, PP, effectiveness and move description. |
 | Targets | Choose an opponent or ally when the move permits it. The client handles each player's turn. |
 | Mega Evolution | The icon in move details activates when the game allows it and the Pokémon holds a compatible stone. |

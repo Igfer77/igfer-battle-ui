@@ -1,8 +1,12 @@
 [English](testing.md) · **Español**
 
-# Validación de 1.0 RC1
+# Validación en Windows
 
 [Volver a la guía](../README.es.md) · [Matriz de pruebas en Windows](../tests/pc.csv)
+
+## Windows · MonMMO 0.2.226
+
+Se verificaron la suma SHA-256, la integridad del JAR y los componentes de combate, equipo y subida de nivel. Estas comprobaciones no ejecutan el juego.
 
 ## 1.0 RC1 · Windows · MonMMO 0.2.224
 
@@ -45,7 +49,7 @@ Antes de marcar la versión como estable, revisa los resultados con el cliente e
 Con Python 3, desde la raíz del repositorio, indica la ruta del JAR descargado.
 
 ```powershell
-py tests/verificar.py "C:\ruta\client-0.2.224.jar"
+py tests/verificar.py "C:\ruta\client-0.2.226.jar"
 ```
 
 La prueba lee el archivo sin ejecutarlo. Comprueba su huella, integridad y componentes principales.

@@ -2,6 +2,10 @@
 
 # Changelog
 
+## Windows · MonMMO 0.2.226
+
+Updated for client 0.2.226 with the party switch menu and a compact summary of stat gains on level up. The guide now includes three in-game screenshots.
+
 ## 1.0 RC1 · Windows · MonMMO 0.2.224
 
 In doubles, a gold border shows which Pokémon is choosing its action. Hold **H** to see damage and healing totals for each side by turn. Crowded stat panels highlight the strongest changes and keep the full breakdown on hover.

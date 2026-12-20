@@ -1,8 +1,12 @@
 **English** · [Español](pruebas.md)
 
-# 1.0 RC1 validation
+# Windows validation
 
 [Back to the guide](../README.md) · [Windows test matrix](../tests/pc-en.csv)
+
+## Windows · MonMMO 0.2.226
+
+The SHA-256 checksum, archive integrity and battle, party and level-up components were verified. These checks do not launch the game.
 
 ## 1.0 RC1 · Windows · MonMMO 0.2.224
 
@@ -45,7 +49,7 @@ Review live results before marking the build stable. Prioritize crashes, incorre
 From the repository root, use Python 3 to check the downloaded JAR.
 
 ```powershell
-py tests/verificar.py "C:\path\client-0.2.224.jar"
+py tests/verificar.py "C:\path\client-0.2.226.jar"
 ```
 
 The script checks hashes, archive integrity and key components without running the client.

@@ -4,16 +4,16 @@
   <img src="docs/media/brand.svg" width="820" alt="Igfer Battle UI para MonMMO">
 </div>
 
-## [Descargar client-0.2.224.jar](https://raw.githubusercontent.com/Igfer77/igfer-battle-ui/586766086f3779e5f1a4eeb364cd089bd83ed5d5/client-0.2.224.jar)
+## [Descargar client-0.2.226.jar](https://raw.githubusercontent.com/Igfer77/igfer-battle-ui/5c8f67638f16a14c9e8f526c43645becaa50b303/client-0.2.226.jar)
 
-**Windows · Igfer Battle UI 1.0 RC1 · 17.73 MB**
+**Windows · Igfer Battle UI · 17.76 MB**
 
-Solo para **MonMMO 0.2.224**. Si en tu carpeta aparece otra versión, conserva el cliente oficial.
+Solo para **MonMMO 0.2.226**. Si en tu carpeta aparece otra versión, conserva el cliente oficial.
 
 ### Instalación
 
 1. Cierra MonMMO y el launcher. Pulsa **Win + R**, pega `%LOCALAPPDATA%\MonMMO\game\MonMMO\app` y pulsa Enter.
-2. Guarda una copia del original fuera de `app`. Reemplaza `client-0.2.224.jar` con el archivo descargado. Conserva el nombre exacto, sin `(1)`.
+2. Guarda una copia del original fuera de `app`. Reemplaza `client-0.2.226.jar` con el archivo descargado. Conserva el nombre exacto, sin `(1)`.
 3. Abre el juego. En **Settings → Display → Battle**, usa las flechas para elegir **Igfer Battle UI**. Entra en un combate y mantén **H** para ver el historial.
 
 [Ayuda](docs/soporte.md) · [SHA-256](SHA256SUMS.txt) · [Pruebas](docs/pruebas.md) · [Cambios](CHANGELOG.es.md)
@@ -42,6 +42,8 @@ En dobles, el borde dorado identifica al Pokémon que elige acción. Mantén **H
 | --- | --- |
 | Individuales | PS animados, porcentaje, experiencia, nivel, género, estado, tipos y estrella dorada de los shiny. |
 | Dobles y co-op | Tarjetas por puesto en horizontal. Aliados abajo a la izquierda, rivales arriba a la derecha y Poké Balls en columnas exteriores. |
+| Equipo | Revisa los PS, los movimientos, los PP y la habilidad antes de cambiar de Pokémon. |
+| Subida de nivel | Un panel compacto muestra los nuevos valores y cuánto aumentó cada estadística. |
 | Fight | Tipo, categoría, potencia, precisión, prioridad, PP, efectividad y descripción del movimiento. |
 | Objetivos | Elige un rival o un aliado cuando el movimiento lo permita. El cliente gestiona los turnos de cada jugador. |
 | Mega Evolución | Icono en la descripción del movimiento. Se activa si el juego permite la evolución y el Pokémon lleva la piedra compatible. |
