@@ -22,21 +22,19 @@ Solo para **MonMMO 0.2.224**. Si en tu carpeta aparece otra versión, conserva e
 
 En dobles, el borde dorado identifica al Pokémon que elige acción. Mantén **H** para revisar el daño y la recuperación de cada equipo por turno. Cuando se acumulan cambios de estadísticas, el panel prioriza los más importantes y conserva el detalle al pasar el cursor.
 
-## Vista previa del combate
+## Capturas de juego · MonMMO 0.2.226
 
-*Prototipos con los iconos de la versión actual y datos de ejemplo. Omitimos el escenario y los personajes para que puedas leer los paneles.*
+**Combate y registro** · Intimidación reduce el Ataque de Flaaffy. El indicador rojo muestra el multiplicador de 0,67× y el registro explica qué pasó.
 
-**Individuales · ¿Cuántos PS perdiste realmente?** Blastoise recibe 36 PS de daño y recupera 9 con Restos. El registro separa ambos efectos y muestra el porcentaje de cada uno.
+![Flaaffy frente al Gyarados rojo con el registro de combate abierto](docs/media/battle-226.webp)
 
-![Prototipo de individuales con PS, lluvia y registro de daño y curación](docs/media/singles-991.png)
+**Movimientos** · Trueno tiene ventaja ×4, pero solo un 70 % de precisión. Compara la efectividad y los PP sin salir del menú.
 
-**Movimientos · Compara antes de elegir.** Contra Arcanine, Surf hace daño supereficaz y conserva 13 de 15 PP. A la derecha puedes consultar potencia, precisión y categoría.
+![Trueno seleccionado con 10 de 10 PP, potencia 110 y precisión del 70 %](docs/media/fight-226.webp)
 
-![Prototipo del menú Fight con Surf seleccionado y sus detalles](docs/media/moves-991.png)
+**Cambio de Pokémon** · Antes de elegir a Coquito, puedes revisar sus PS, movimientos, PP, habilidad y objeto equipado.
 
-**Dobles y cooperativo · ¿Vale la pena usar Surf?** Rhydon es vulnerable al agua (×4) y Gyarados la resiste (×0.5). El marco rojo avisa que tu propio Arcanine también está en el área (×2).
-
-![Prototipo de dobles con dos rivales en cian y el aviso Ally in range sobre Arcanine](docs/media/doubles-991.png)
+![Coquito seleccionado con 72 de 106 PS y sus cuatro movimientos](docs/media/party-226.webp)
 
 ## En combate
 

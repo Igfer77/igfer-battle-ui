@@ -22,21 +22,19 @@ Will Surf hit your teammate? How much HP did your opponent recover last turn? **
 
 In doubles, a gold border shows which Pokémon is choosing its action. Hold **H** to see damage and healing totals for each side by turn. Crowded stat panels highlight the strongest changes and keep the full breakdown on hover.
 
-## Battle previews
+## In-game screenshots · MonMMO 0.2.226
 
-*These prototypes use icons from the current build and sample battle data. The arena and characters are omitted to keep the panels easy to read.*
+**Battle and log** · Intimidate lowers Flaaffy’s Attack. The red badge shows the 0.67× multiplier and the log tells you why it changed.
 
-**Singles · How much HP did you actually lose?** Blastoise takes 36 damage and recovers 9 HP with Leftovers. The log breaks out both events with their percentages.
+![Flaaffy facing the red Gyarados with the battle log open](docs/media/battle-226.webp)
 
-![Singles prototype with HP, rain and a color-coded damage and healing log](docs/media/singles-991.png)
+**Move selection** · Thunder hits for ×4 effectiveness, but has only 70% accuracy. Compare effectiveness and remaining PP before choosing a move.
 
-**Fight · Compare moves before you commit.** Surf is super effective against Arcanine and has 13 of 15 PP left. Check power, accuracy and category in the panel on the right.
+![Thunder selected with 10 of 10 PP, 110 power and 70% accuracy](docs/media/fight-226.webp)
 
-![Fight prototype with Surf selected and its move details](docs/media/moves-991.png)
+**Switching Pokémon** · Check Coquito’s HP, moves, PP, ability and held item before switching in.
 
-**Doubles and co-op · Is Surf worth the risk?** Rhydon is weak to Water (×4) and Gyarados resists it (×0.5). The red outline warns that your own Arcanine is in range too (×2).
-
-![Doubles prototype with both opponents in cyan and a red Ally in range warning above Arcanine](docs/media/doubles-991.png)
+![Coquito selected with 72 of 106 HP and all four moves visible](docs/media/party-226.webp)
 
 ## In battle
 
