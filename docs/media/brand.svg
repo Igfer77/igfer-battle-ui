@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 168" width="920" height="168">
-<rect width="920" height="168" rx="18" fill="#102035"/>
-<path d="M693 0h227v168H573Z" fill="#182e49"/><path d="M763 0h42L685 168h-42Z" fill="#1f3b59"/>
-<g fill="#54d8ff"><path d="M51 42h73l-10 14H41zM41 111h73l10 14H51z"/><path d="M62 65h27L69 102H42z"/></g>
-<path d="M102 60q4 20 24 24-20 4-24 24-4-20-24-24 20-4 24-24" fill="#ffdb33"/>
-<g font-family="Segoe UI,Arial,sans-serif" fill="#f6faff"><text x="155" y="90" font-weight="700" font-size="54">Igfer Battle UI</text><text x="158" y="123" font-size="16" letter-spacing="3" fill="#9cc0dc">MONMMO  /  PC</text></g>
-<rect x="701" y="73" width="172" height="20" rx="3" fill="#0c1829"/><rect x="704" y="76" width="135" height="14" rx="2" fill="#2ae02b"/><path d="M703 103h91" stroke="#54d8ff" stroke-width="4"/>
-</svg>
